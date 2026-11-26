@@ -15,7 +15,7 @@ import java.util.Set;
  * (draft-ietf-jose-pq-composite-sigs-04).
  *
  * <p>No cryptography here: BouncyCastle's LAMPS composite signature implementation does the work
- * (proven to match the JOSE draft, my_learning_guide.md sections 23.5 and 24.3). This class only
+ * (proven to match the JOSE draft). This class only
  * maps JOSE algorithm names to JCA names and enforces the algorithm checks.
  */
 public abstract class CompositeProvider extends BaseJWSProvider {

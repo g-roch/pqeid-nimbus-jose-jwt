@@ -42,7 +42,7 @@ import java.util.Set;
  *
  * <p>BouncyCastle 1.84 stores composite keys in exactly these encodings (LAMPS), so converting
  * to JCA keys only wraps the bytes in SubjectPublicKeyInfo / PKCS#8 with the composite OID
- * (proven against the draft's official example, my_learning_guide.md section 24.3).
+ * (proven against the draft's official example).
  *
  * <p>Data-based keys only: no X.509 certificate or KeyStore support in this PoC.
  */
